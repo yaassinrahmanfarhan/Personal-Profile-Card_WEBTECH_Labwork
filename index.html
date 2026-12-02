@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Profile card of Yaassin Rahman Farhan, software developer and student at Leading University.">
+  <title>Yaassin Rahman Farhan | Profile Card</title>
+
+  <!-- Fonts (falls back to system fonts when offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Decorative background glows -->
+  <div class="glow glow--violet" aria-hidden="true"></div>
+  <div class="glow glow--mint" aria-hidden="true"></div>
+
+  <main class="stage">
+
+    <!-- Swinging assembly: lanyard strap + clip + card -->
+    <div class="badge">
+      <div class="badge__strap">Leading University</div>
+      <div class="badge__clip" aria-hidden="true"></div>
+
+      <article class="profile-card">
+
+        <!-- Banner -->
+        <div class="profile-card__banner" aria-hidden="true"></div>
+
+        <!-- Photograph (save your picture as photo.jpg beside this file) -->
+        <figure class="avatar">
+          <span class="avatar__ring" aria-hidden="true"></span>
+          <div class="avatar__frame">
+            <span class="avatar__initials" aria-hidden="true">YF</span>
+            <img class="avatar__img" src="pfp.png" width="256" height="256"
+                 alt="Photograph of Yaassin Rahman Farhan"
+                 onerror="this.style.display='none'">
+          </div>
+        </figure>
+
+        <!-- Name and role -->
+        <header class="profile-card__identity">
+          <h1 class="profile-card__name">Yaassin Rahman Farhan</h1>
+          <p class="profile-card__role">Software developer and university student</p>
+        </header>
+
+        <!-- About -->
+        <section class="section" aria-labelledby="about-title">
+          <h2 class="section__title" id="about-title">About me</h2>
+          <p class="section__text">
+            I build web and mobile apps, from Node.js and Express backends to
+            React Native screens. I like turning a rough idea into something
+            people can actually use.
+          </p>
+        </section>
+
+        <!-- Education -->
+        <section class="section" aria-labelledby="education-title">
+          <h2 class="section__title" id="education-title">Education</h2>
+          <div class="education">
+            <div class="education__logo" aria-hidden="true">LU</div>
+            <div class="education__details">
+              <strong class="education__school">Leading University</strong>
+              <span class="education__program">B.Sc. in CSE </span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="section section--last" aria-labelledby="contact-title">
+          <h2 class="section__title" id="contact-title">Contact</h2>
+          <ul class="contact-list">
+            <li>
+              <a class="contact-link" href="mailto:yaassinrahmanfarhan@gmail.com">
+                <span class="contact-link__icon" aria-hidden="true">&#9993;</span>
+                yaassinrahmanfarhan@gmail.com
+              </a>
+            </li>
+            <li>
+              <a class="contact-link" href="tel:+88016103306668">
+                <span class="contact-link__icon" aria-hidden="true">&#9742;</span>
+                +880 1610-3306668
+              </a>
+            </li>
+            <li>
+              <a class="contact-link" href="https://github.com/yaassinrahmanfarhan">
+                <span class="contact-link__icon" aria-hidden="true">&#9638;</span>
+                github.com/yaassinrahmanfarhan
+              </a>
+            </li>
+          </ul>
+        </section>
+
+      </article>
+    </div>
+
+  </main>
+
+</body>
+</html>
